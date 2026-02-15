@@ -1,5 +1,3 @@
-# Font Changer
-
 Welcome to the **Font Changer** Wiki! This project lets you change text into different styles using Unicode characters.
 
 ## Navigation
