@@ -1,1 +1,1 @@
-**Next:** [Getting Started](Getting%20Started) | **View on GitHub:** [Font Changer Repo](https://github.com/Oscilllate/Font-Changer)
+[Home](Home) | [Getting Started](Getting%20Started) | [Changelog](Changelog) | [GitHub Repo](https://github.com/Oscilllate/Font-Changer)
