@@ -1,7 +1,7 @@
 Welcome to the **Font Changer** Wiki! This project lets you change text into different styles using Unicode characters.
 
 ## Navigation
-[Home](Home) | [Getting Started](Getting Started) | [Usage](Usage) | [API](API) | [Contributing](Contributing) | [FAQ](FAQ) | [Changelog](Changelog)
+[Home](Home) | [Getting Started](Getting%20Started) | [Usage](Usage) | [API](API) | [Contributing](Contributing) | [FAQ](FAQ) | [Changelog](Changelog)
 
 ---
 
