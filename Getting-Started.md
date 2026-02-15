@@ -1,5 +1,3 @@
-# Getting Started
-
 ## Prerequisites
 - Any modern web browser (Chrome, Firefox, Edge, Safari)
 - No installation required (all files are client-side)
